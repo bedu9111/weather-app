@@ -73,4 +73,4 @@ like this one. If you'd rather use OpenWeatherMap, you only need to change
 `src/api/weatherApi.js` — the rest of the app (components, hook) doesn't
 need to know which API is behind it.
 
-## Live : 
+## Live : https://weather-app-gamma-bice-52.vercel.app/
