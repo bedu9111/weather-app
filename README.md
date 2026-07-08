@@ -73,9 +73,4 @@ like this one. If you'd rather use OpenWeatherMap, you only need to change
 `src/api/weatherApi.js` — the rest of the app (components, hook) doesn't
 need to know which API is behind it.
 
-## Notes
-
-- Default city on first load is Kathmandu — change `DEFAULT_CITY` in
-  `src/hooks/useWeather.js` if you want a different default.
-- Colors and fonts are defined as CSS variables in `src/index.css`, so
-  re-theming the app means editing one file.
+## Live : 
