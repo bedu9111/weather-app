@@ -1,0 +1,75 @@
+.forecast-card {
+  display: grid;
+  grid-template-columns: 52px 26px 1fr 40px 28px 70px 28px;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.85rem;
+}
+
+.forecast-card:last-child {
+  border-bottom: none;
+}
+
+.forecast-card__day {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.forecast-card__icon {
+  display: flex;
+  color: var(--color-text-muted);
+}
+
+.forecast-card__label {
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.forecast-card__pop {
+  color: var(--color-cool);
+  font-size: 0.75rem;
+  font-family: var(--font-data);
+  text-align: right;
+}
+
+.forecast-card__min {
+  color: var(--color-text-faint);
+  text-align: right;
+  font-family: var(--font-data);
+}
+
+.forecast-card__max {
+  color: var(--color-text);
+  font-weight: 600;
+  font-family: var(--font-data);
+}
+
+.forecast-card__bar {
+  position: relative;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--color-surface-alt);
+}
+
+.forecast-card__bar-fill {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--color-cool), var(--color-warm));
+}
+
+@media (max-width: 480px) {
+  .forecast-card {
+    grid-template-columns: 44px 22px 1fr 40px 28px 54px 24px;
+    font-size: 0.8rem;
+    gap: 6px;
+  }
+  .forecast-card__label {
+    display: none;
+  }
+}

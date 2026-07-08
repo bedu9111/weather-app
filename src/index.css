@@ -1,0 +1,86 @@
+/* ---------------------------------------------
+   Design tokens
+   A practical, instrument-like palette instead of
+   generic "AI purple gradient" defaults.
+--------------------------------------------- */
+:root {
+  /* surfaces */
+  --color-bg: #eef1f5;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f5f7fa;
+  --color-border: #dde3ea;
+
+  /* text */
+  --color-text: #1b2430;
+  --color-text-muted: #5c6b7a;
+  --color-text-faint: #94a3b3;
+
+  /* accents (function over decoration) */
+  --color-accent: #3865c9;      /* primary - denim blue */
+  --color-accent-dark: #294d9e;
+  --color-warm: #d97a2b;        /* heat / high temp */
+  --color-cool: #2f9bd6;        /* cold / low temp */
+  --color-good: #3f9153;        /* good air / comfortable */
+  --color-alert: #cf4a4a;       /* warnings */
+
+  /* type */
+  --font-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-data: "DM Mono", "SFMono-Regular", Consolas, monospace;
+
+  /* radii + shadow */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-card: 0 1px 2px rgba(20, 30, 45, 0.04), 0 8px 24px rgba(20, 30, 45, 0.06);
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-ui);
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.4;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+input {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+/* visible keyboard focus, not removed */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
